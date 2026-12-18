@@ -5,7 +5,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=900&color=8AB4F8&center=true&vCenter=true&width=640&lines=Real+prompts.+Real+results.;Collect+%E2%86%92+verify+%E2%86%92+structure+%E2%86%92+share;Built+for+humans%2C+readable+by+agents)](https://github.com/joguray821)
 
 ![Focus](https://img.shields.io/badge/focus-AI_video_%C2%B7_agents_%C2%B7_creator_tools-7c5cff?style=flat-square)
-![Languages](https://img.shields.io/badge/EN-%E4%B8%AD%E6%96%87-%E6%97%A5%E6%9C%AC%E8%AA%9E-%ED%95%9C%EA%B5%AD%EC%96%B4-4a9eff?style=flat-square)
+![Languages](https://img.shields.io/badge/languages-EN%20%7C%20%E4%B8%AD%E6%96%87%20%7C%20%E6%97%A5%E6%9C%AC%E8%AA%9E%20%7C%20%ED%95%9C%EA%B5%AD%EC%96%B4-4a9eff?style=flat-square)
 ![Updated](https://img.shields.io/badge/updated-daily-2ea043?style=flat-square)
 
 </div>
