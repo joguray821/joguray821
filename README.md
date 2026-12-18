@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1033,50:3b2d63,100:4a9eff&height=170&section=header&text=Ray&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=curating%20agent-ready%20open%20resources%20%C2%B7%20AI%20video%20%C2%B7%20creator%20tools&descSize=16&descAlignY=58" width="100%" alt="Ray"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1033,50:3b2d63,100:4a9eff&height=170&section=header&text=joguray&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=curating%20agent-ready%20open%20resources%20%C2%B7%20AI%20video%20%C2%B7%20creator%20tools&descSize=16&descAlignY=58" width="100%" alt="joguray"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=900&color=8AB4F8&center=true&vCenter=true&width=640&lines=Real+prompts.+Real+results.;Collect+%E2%86%92+verify+%E2%86%92+structure+%E2%86%92+share;Built+for+humans%2C+readable+by+agents)](https://github.com/joguray821)
 
@@ -11,7 +11,7 @@
 </div>
 
 ```ts
-const ray = {
+const joguray = {
   role: "curator-builder",
   stack: ["TypeScript", "Python", "AI agents", "prompt engineering"],
   currently: "collecting Muse Video 2.0 prompts + example clips, daily",
@@ -50,6 +50,6 @@ const ray = {
 
 *If a repo here saved you time, a ⭐ helps other people find it.*
 
-**Ray** · [Gallery](https://joguray821.github.io/muse-video-prompts-hub/) · EN / 中文 / 日本語 / 한국어
+**joguray** · [Gallery](https://joguray821.github.io/muse-video-prompts-hub/) · EN / 中文 / 日本語 / 한국어
 
 </div>
