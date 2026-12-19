@@ -24,6 +24,7 @@ const joguray = {
 | Project | What it is | Live |
 |---|---|---|
 | 🎬 **[muse-video-prompts-hub](https://github.com/joguray821/muse-video-prompts-hub)** | 137 Muse Video prompts **with example clips** — 2.0 & 1.0, searchable gallery in EN/中文/日本語/한국어, updated daily from X | [▶ Gallery](https://joguray821.github.io/muse-video-prompts-hub/) |
+| 🎭 **[OpenCastingFaces](https://github.com/joguray821/OpenCastingFaces)** | 160 geometry-aligned synthetic casting portraits + YuNet/SFace identity-consistency toolkit for PuLID / IP-Adapter / LoRA | [⬇ Dataset](https://github.com/joguray821/OpenCastingFaces/releases) |
 | 🧭 **[cn-creator-agent](https://github.com/joguray821/cn-creator-agent)** | 国内平台运营工具与 Skill 精选整合 — 小红书/抖音/B站/公众号/知乎/X，31 entries with licenses & risks checked | — |
 | 🗺️ **[repo-to-roadmap](https://github.com/joguray821/repo-to-roadmap)** | Paste any codebase → 7-day learning roadmap, directory map, first 10 files, agent context | — |
 
